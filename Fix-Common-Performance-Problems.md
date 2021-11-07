@@ -53,5 +53,7 @@ The first step to make application faster is to save memory. Creating and copyin
 
 Most string manipulations can be done in place. Instead of making a changed copy, change the original. Functions for in-place modifications are: gsub!, capitalize!, downcase!, upcase!, delete!, reverse!, slice! etc. Use them as much as possible when the original string is not needed.
 
-8. Use << instead of += for string concatenation. 
+Use << instead of += for string concatenation. 
+
+
 
