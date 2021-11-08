@@ -55,5 +55,28 @@ Most string manipulations can be done in place. Instead of making a changed copy
 
 Use << instead of += for string concatenation. 
 
+## Modify Arrays and Hashes in Place
+
+Bang functions like map!, select!, reject! and others can be used to modify arrays and hashes in place. Do not create a modified copy of the same array unless really necessary.
+
+## Read Files Line by Line
+
+It takes memory to read the whole file. Instead of:
+
+```ruby
+File.read
+```
+
+use:
+
+```ruby
+File.readlines
+```
+
+Read and parse data files line by line as much as possible. 
+
+## Watch for Memory Leaks Caused by Callbacks
+
+Be careful when you create a block or Proc callback. If you store it somewhere, you will also keep references to its execution context. This hurts performance and may even leak memory.
 
 
